@@ -7,6 +7,7 @@ A lightweight static website for Launchpad AI, designed for deployment on Cloudf
 - `start-here.html` — beginner path
 - `ai-tools.html` — AI tool evaluation guide
 - `business-tools.html` — business software categories
+- `systeme-io.html` — Systeme.io platform overview
 - `guides.html` — guide index
 - `about.html` — about page
 - `disclosure.html` — affiliate disclosure
@@ -14,15 +15,15 @@ A lightweight static website for Launchpad AI, designed for deployment on Cloudf
 - `styles.css` — responsive styling
 - `script.js` — tiny footer-year helper
 
-## Deploy with GitHub + Cloudflare Pages
-1. Create a public GitHub repository named `launchpad-ai`.
-2. Upload the contents of this folder to the repository root (not the enclosing folder).
-3. In Cloudflare, open Workers & Pages → Create application → Pages → Connect to Git.
-4. Select the `launchpad-ai` repository.
-5. Framework preset: **None**.
-6. Build command: leave blank.
-7. Build output directory: `.` (repository root).
-8. Deploy.
+## Current deployment
+
+- GitHub repository: `travis102324/launchpad-ai2`
+- Hosting: Cloudflare Pages, connected to the `main` branch
+- Framework preset: **None**
+- Build command: `exit 0`
+- Build output directory: `/` (repository root)
+
+Push committed changes to `main` to trigger a new Cloudflare Pages deployment.
 
 ## Important before monetization
 - Do not add affiliate links until the relevant program approves the account and supplies your tracking URL.
@@ -36,3 +37,11 @@ A lightweight static website for Launchpad AI, designed for deployment on Cloudf
 When approved, add your actual tracking URL to the relevant product recommendation. Never invent tracking URLs. Use `rel="sponsored nofollow"` on affiliate links and keep a clear disclosure near the recommendation.
 
 This starter site intentionally contains no fabricated reviews, fake testimonials, fake earnings claims, or unapproved affiliate links.
+
+## Affiliate partner record
+
+| Partner | Status | Tracking URL |
+|---|---|---|
+| Systeme.io | Affiliate link received | https://systeme.io/?sa=sa026471376287d0dadd54536361bbb165665bbd02 |
+
+Keep the Systeme.io tracking URL exactly as supplied, including the `sa` parameter. Do not add `www`; the provider's help center warns that doing so can break tracking.
