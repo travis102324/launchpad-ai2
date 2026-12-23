@@ -8,6 +8,10 @@ A lightweight static website for Launchpad AI, designed for deployment on Cloudf
 - `ai-tools.html` — AI tool evaluation guide
 - `business-tools.html` — business software categories
 - `systeme-io.html` — Systeme.io platform overview
+- `small-business-software-stack.html` — small-business software selection guide
+- `how-to-evaluate-ai-tools.html` — AI tool evaluation checklist
+- `website-vs-all-in-one-platform.html` — website builder vs all-in-one comparison
+- `sitemap.xml` and `robots.txt` — search crawler discovery
 - `guides.html` — guide index
 - `about.html` — about page
 - `disclosure.html` — affiliate disclosure
@@ -24,6 +28,12 @@ A lightweight static website for Launchpad AI, designed for deployment on Cloudf
 - Build output directory: `/` (repository root)
 
 Push committed changes to `main` to trigger a new Cloudflare Pages deployment.
+
+## Search and content update (December 23, 2026)
+- Added three original educational guides with page titles, descriptions, canonical URLs, Open Graph metadata, and Article structured data.
+- Updated the homepage and Guides index with internal links to the new content.
+- Added `sitemap.xml` and `robots.txt` for search crawler discovery.
+- Newsletter signup remains marked as coming soon; no email collection has been enabled because no mailing-list provider or destination has been connected.
 
 ## Important before monetization
 - Do not add affiliate links until the relevant program approves the account and supplies your tracking URL.
