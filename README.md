@@ -19,7 +19,7 @@ Static site for Cloudflare Pages. Deploy the contents of this folder to the repo
 Uses the supplied Launchpad AI identity without redesign: deep navy `#0A0F1F`, navy `#111B33`, electric blue `#1E90FF`, cyan `#00E5FF`, violet `#7A2DFF`, magenta `#FF2D8E`, white; Orbitron headings and Inter body text; supplied rocket/orbit icon; official tagline “LAUNCH IDEAS. SCALE IMPACT.”
 
 ## Canonical deployment
-The existing deployment origin is `https://launchpad-ai2.pages.dev`. Canonical URLs, sitemap, and robots.txt use this origin.
+The existing deployment origin is `https://launchpadai.bid`. Canonical URLs, sitemap, and robots.txt use this origin.
 
 ## Content integrity
 The three long-form guides each own a distinct search intent. Category pages introduce a subject and link to the relevant guide rather than reproducing the full article. `guides.html` is the single index of long-form guides. Do not create alternate URLs or duplicate article pages for these topics.
