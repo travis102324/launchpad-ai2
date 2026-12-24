@@ -16,10 +16,10 @@ Static site for Cloudflare Pages. Deploy the contents of this folder to the repo
 - `assets/launchpad-icon.png` — crop of the supplied official brand icon
 
 ## Brand implementation
-Uses the supplied Launchpad AI identity without redesign: deep navy `#0A0F1F`, navy `#111B33`, electric blue `#1E90FF`, cyan `#00E5FF`, violet `#7A2DFF`, magenta `#FF2D8E`, white; Orbitron headings and Inter body text; supplied rocket/orbit icon; official tagline “LAUNCH IDEAS. SCALE IMPACT.”
+Uses the supplied Launchpad AI identity without redesign: deep navy `#0B1020`, slate navy `#1A2238`, electric blue `#2563EB`, cyan `#22D3EE`, violet `#7C3AED`, magenta `#D946EF`, white; Orbitron headings and Inter body text; supplied rocket/orbit icon; official tagline “LAUNCH IDEAS. SCALE IMPACT.”
 
 ## Canonical deployment
-The existing deployment origin is `https://launchpadai.bid`. Canonical URLs, sitemap, and robots.txt use this origin.
+The existing deployment origin is `https://launchpadai.bid`. Canonical URLs, sitemap, and robots.txt use this origin. Cloudflare Pages serves extensionless public URLs, so internal links, canonicals, and sitemap entries omit `.html`.
 
 ## Content integrity
 The three long-form guides each own a distinct search intent. Category pages introduce a subject and link to the relevant guide rather than reproducing the full article. `guides.html` is the single index of long-form guides. Do not create alternate URLs or duplicate article pages for these topics.
