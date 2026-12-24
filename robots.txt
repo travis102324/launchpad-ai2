@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://launchpad-ai2.pages.dev/sitemap.xml
+Sitemap: https://launchpadai.bid/sitemap.xml
