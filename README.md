@@ -1,57 +1,34 @@
-# Launchpad AI website
+# Launchpad AI — website package
 
-A lightweight static website for Launchpad AI, designed for deployment on Cloudflare Pages.
+Static site for Cloudflare Pages. Deploy the contents of this folder to the repository root.
 
-## Files
-- `index.html` — homepage
-- `start-here.html` — beginner path
-- `ai-tools.html` — AI tool evaluation guide
-- `business-tools.html` — business software categories
-- `systeme-io.html` — Systeme.io platform overview
-- `small-business-software-stack.html` — small-business software selection guide
-- `how-to-evaluate-ai-tools.html` — AI tool evaluation checklist
-- `website-vs-all-in-one-platform.html` — website builder vs all-in-one comparison
-- `sitemap.xml` and `robots.txt` — search crawler discovery
-- `guides.html` — guide index
-- `about.html` — about page
-- `disclosure.html` — affiliate disclosure
-- `editorial-standards.html` — editorial policy
-- `styles.css` — responsive styling
-- `script.js` — tiny footer-year helper
+## Content structure
+- `index.html` — homepage and primary entry points
+- `start-here.html` — beginner route through the site
+- `ai-tools.html` — AI tool category hub; links to the dedicated evaluation article
+- `business-tools.html` — business software category hub; links to the stack and platform articles
+- `guides.html` — canonical index for all long-form guides
+- `small-business-software-stack.html` — core business software selection guide
+- `how-to-evaluate-ai-tools.html` — AI evaluation checklist
+- `website-vs-all-in-one-platform.html` — website builder/platform decision guide
+- `systeme-io.html` — disclosed platform overview using the supplied affiliate URL
+- `about.html`, `disclosure.html`, `editorial-standards.html` — trust and policy pages
+- `assets/launchpad-icon.png` — crop of the supplied official brand icon
 
-## Current deployment
+## Brand implementation
+Uses the supplied Launchpad AI identity without redesign: deep navy `#0A0F1F`, navy `#111B33`, electric blue `#1E90FF`, cyan `#00E5FF`, violet `#7A2DFF`, magenta `#FF2D8E`, white; Orbitron headings and Inter body text; supplied rocket/orbit icon; official tagline “LAUNCH IDEAS. SCALE IMPACT.”
 
-- GitHub repository: `travis102324/launchpad-ai2`
-- Hosting: Cloudflare Pages, connected to the `main` branch
-- Framework preset: **None**
-- Build command: `exit 0`
-- Build output directory: `/` (repository root)
+## Canonical deployment
+The existing deployment origin is `https://launchpad-ai2.pages.dev`. Canonical URLs, sitemap, and robots.txt use this origin.
 
-Push committed changes to `main` to trigger a new Cloudflare Pages deployment.
+## Content integrity
+The three long-form guides each own a distinct search intent. Category pages introduce a subject and link to the relevant guide rather than reproducing the full article. `guides.html` is the single index of long-form guides. Do not create alternate URLs or duplicate article pages for these topics.
 
-## Search and content update (December 23, 2026)
-- Added three original educational guides with page titles, descriptions, canonical URLs, Open Graph metadata, and Article structured data.
-- Updated the homepage and Guides index with internal links to the new content.
-- Added `sitemap.xml` and `robots.txt` for search crawler discovery.
-- Newsletter signup remains marked as coming soon; no email collection has been enabled because no mailing-list provider or destination has been connected.
+## Deployment
+Cloudflare Pages, Framework preset: None, build command `exit 0`, output directory `/` (repository root). Commit and push the files to the connected `main` branch to publish.
 
-## Important before monetization
-- Do not add affiliate links until the relevant program approves the account and supplies your tracking URL.
-- Replace or supplement general pages with original, genuinely useful reviews and comparisons.
-- Verify product features, pricing, commission terms, and claims at the source before publishing.
-- Keep clear affiliate disclosures close to affiliate recommendations.
-- Add a real business contact email before inviting partnership inquiries.
-- Check name, domain, and trademark availability before investing in the brand.
+## Affiliate note
+The Systeme.io overview contains the affiliate URL supplied by the site owner. Keep the disclosure visible and retain `rel="sponsored nofollow"` on the affiliate CTA. Verify product details and pricing with the provider before updates.
 
-## Add affiliate links safely
-When approved, add your actual tracking URL to the relevant product recommendation. Never invent tracking URLs. Use `rel="sponsored nofollow"` on affiliate links and keep a clear disclosure near the recommendation.
-
-This starter site intentionally contains no fabricated reviews, fake testimonials, fake earnings claims, or unapproved affiliate links.
-
-## Affiliate partner record
-
-| Partner | Status | Tracking URL |
-|---|---|---|
-| Systeme.io | Affiliate link received | https://systeme.io/?sa=sa026471376287d0dadd54536361bbb165665bbd02 |
-
-Keep the Systeme.io tracking URL exactly as supplied, including the `sa` parameter. Do not add `www`; the provider's help center warns that doing so can break tracking.
+## Newsletter
+Signup remains marked as coming soon. No form is presented as active until a mailing-list destination is configured.
